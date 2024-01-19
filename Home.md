@@ -31,6 +31,11 @@ The primary goal is to research and develop an early detection model targeting a
 
 ## Project Details
 
+### Overview of the Project Objective: 
+The primary goal is to research and develop an early detection model targeting a specific stage in the ransomware attack chain. The goal is to: 
+- Implement more than one detection layer, contingent upon the progress of research and the constraints of time. 
+- Operate effectively between stages 3 to 9 of the ransomware attack chain, with a preference for earlier detection. 
+
 ### Established Facts
 - The project is not focused on ML as a mandatory component.
 - The architecture and technologies for the model(s) will be determined based on the target stage and detection approach.
