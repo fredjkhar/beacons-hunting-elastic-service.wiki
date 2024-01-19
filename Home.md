@@ -22,6 +22,8 @@ Client's Full Name: Michael Simister
 
 Client's Email Address: Michael.Simister@bell.ca
 
+Client's Affiliation: Bell
+
 Group: T64 on Academic Teams, T18 on Brightspace (to be confirmed)
 
 Group members: Tisham Islam, Adnane Bouchama, Noah Thompson, Fredj Kharroubi
