@@ -13,6 +13,7 @@ To research the earlier stages that occur (post phishing) during a ransomware at
 - Data Exfiltration
 - Log Deletion or Manipulation
 - Data Encryption
+
 Ideally the project would involve the implementation of a model for early detection somewhere between stages 3-9.
 Client's Full Name: Michael Simister
 Client's Email Address: Michael.Simister@bell.ca
