@@ -1,5 +1,7 @@
-Pre-ransomware Activity Detection Model - Security & ML
-To research the earlier stages that occur (post phishing) during a ransomware attack and develop methods for the earliest detection of pre-ransomware activity. This project is not focused on detection of phishing, but rather implementing one or multiple layers of detection further along the ransomware attack chain Note: The ransomware attack chain in this case is:
+# Pre-ransomware Activity Detection Model - Security & ML
+To research the earlier stages that occur (post phishing) during a ransomware attack and develop methods for the earliest detection of pre-ransomware activity. This project is not focused on detection of phishing, but rather implementing one or multiple layers of detection further along the ransomware attack chain 
+
+Note: The ransomware attack chain in this case is:
 - Phishing
 - Initial Access
 - C2 Communications
