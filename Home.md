@@ -17,7 +17,11 @@ Note: The ransomware attack chain in this case is:
 - Data Encryption
 
 Ideally the project would involve the implementation of a model for early detection somewhere between stages 3-9.
+
 Client's Full Name: Michael Simister
+
 Client's Email Address: Michael.Simister@bell.ca
+
 Group: T64
+
 Group members: Tisham Islam, Adnane Bouchama, Noah Thompson, Fredj Kharroubi
