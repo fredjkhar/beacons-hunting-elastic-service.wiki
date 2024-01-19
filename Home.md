@@ -1,29 +1,53 @@
-# Pre-ransomware Activity Detection Model - Security & ML
-To research the earlier stages that occur (post phishing) during a ransomware attack and develop methods for the earliest detection of pre-ransomware activity. This project is not focused on detection of phishing, but rather implementing one or multiple layers of detection further along the ransomware attack chain 
+# Pre-Ransomware Activity Detection Model - Security & ML
 
-Note: The ransomware attack chain in this case is:
-- Phishing
-- Initial Access
-- C2 Communications
-- Backdoor Installation
-- Establish Persistence
-- Lateral Movement
-- Establish Redundancy
-- Privilege Escalation
-- Data Reconciliation
-- Network or Environment Reconciliation
-- Data Exfiltration
-- Log Deletion or Manipulation
-- Data Encryption
+## Project Overview
 
-Ideally the project would involve the implementation of a model for early detection somewhere between stages 3-9.
+### Objective
+The primary goal is to research and develop an early detection model targeting a specific stage in the ransomware attack chain. The focus is on implementing multiple layers of detection, particularly between stages 3 to 9 of the ransomware attack chain. 
 
-Client's Full Name: Michael Simister
+#### Ransomware Attack Chain
+1. Phishing 
+2. Initial Access
+3. C2 Communications 
+4. Backdoor Installation 
+5. Establish Persistence 
+6. Lateral Movement 
+7. Establish Redundancy
+8. Privilege Escalation
+9. Data Reconciliation 
+10. Network or Environment Reconciliation 
+11. Data Exfiltration 
+12. Log Deletion or Manipulation 
+13. Data Encryption 
 
-Client's Email Address: Michael.Simister@bell.ca
+### Client Information
+- **Full Name:** Michael Simister
+- **Email Address:** [Michael.Simister@bell.ca](mailto:Michael.Simister@bell.ca)
+- **Group:** T64
+- **Group Members:** Tisham Islam, Adnane Bouchama, Noah Thompson, Fredj Kharroubi
 
-Client's Affiliation: Bell
+### First Meeting
+- **Date:** January 17th, 2024
 
-Group: T64 on Academic Teams, T18 on Brightspace
+## Project Details
 
-Group members: Tisham Islam, Adnane Bouchama, Noah Thompson, Fredj Kharroubi
+### Established Facts
+- The project is not focused on ML as a mandatory component.
+- The architecture and technologies for the model(s) will be determined based on the target stage and detection approach.
+- Priority is given to the research phase, guiding design and architectural decisions.
+
+### Communication Modes
+- **Slack:** Primary platform for direct communication with the client.
+- **Weekly Meetings:** 
+  - **Purpose:** Status updates and discussions.
+  - **Schedule:** Every Monday at 3 PM via Microsoft Teams.
+  - **Note:** Email notifications in lieu of meetings if minimal progress.
+
+## Next Steps
+
+### Research Phase (1-2 Weeks)
+- **Objective:** Develop at least one viable option for a minimum of three stages in the attack chain.
+- **Approach Example for Stage 2 – Initial Access**
+  - **Proposed Solution:** [Description of the solution/approach]
+  - **Data Sources:** [Source1], [Source2], ..., [SourceN]
+  - **Additional Information:** [Initial features to implement, development stack/technology to utilize]
