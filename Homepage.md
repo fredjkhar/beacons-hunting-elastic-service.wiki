@@ -23,6 +23,9 @@ The primary goal is to research and develop an early detection model targeting a
 ### Client Information
 - **Full Name:** Michael Simister
 - **Email Address:** [Michael.Simister@bell.ca](mailto:Michael.Simister@bell.ca)
+- **Affiliation:** Bell Canada - Halifax
+
+### Group Information
 - **Group:** T64
 - **Group Members:** Tisham Islam, Adnane Bouchama, Noah Thompson, Fredj Kharroubi
 
