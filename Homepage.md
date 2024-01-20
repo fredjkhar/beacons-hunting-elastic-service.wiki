@@ -27,7 +27,7 @@ The primary goal is to research and develop an early detection model targeting a
 
 ### Group Information
 - **Group:** T64
-- **Group Members:** Tisham Islam, Adnane Bouchama, Noah Thompson, Fredj Kharroubi
+- **Group Members:** Tisham Islam, Adnane Bouchama, Noah Thompson, Fredj Kharroubi, Sergio Villasenor Cruz.
 
 ### First Meeting
 - **Date:** January 17th, 2024
