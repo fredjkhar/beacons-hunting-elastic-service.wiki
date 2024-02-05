@@ -1,4 +1,5 @@
 # Elasticsearch (ELK)
+## Elasticsearch and ELK Description
 **Elasticsearch:** It's a NoSQL JSON-based data store, designed for storing, searching, and analyzing large volumes of data in real-time. It provides a powerful search engine capable of handling complex queries across various types of data.
 
 **Kibana:** This is the visualization layer of the ELK Stack. It offers a web-based UI for configuring Elasticsearch indices, exploring data, and creating dashboards with various widgets and visualizations like charts, graphs, and maps.
@@ -14,7 +15,7 @@ Together, Elasticsearch, Logstash, Kibana, and Beats form the ELK Stack, which i
 - [Elastic YouTube Channel](https://www.youtube.com/watch?v=dRV4MshJCNw&ab_channel=Elastic)
 - [Event Logs and ELK Tutorial (YouTube)](https://www.youtube.com/watch?v=n9mE5MXGkaA&ab_channel=Sematext)
 
-# Event Logs and ELK
+## Event Logs and ELK
 - Windows	1100	The event logging service has shut down
 - Windows	1102	The audit log was cleared
 - 4698, 4699, 4700, 4701, 4702 Events related to Windows scheduled tasks being created, modified, deleted, enabled or disabled
