@@ -68,10 +68,8 @@ https://securitydatasets.com/notebooks/atomic/windows/persistence/intro.html
 ![image](https://github.com/fredjkhar/SEG491X-T64-Capstone/assets/105554676/e674e4f5-5e79-40ca-8c6e-76539236c1b0)
 
 ## Anomaly Detection Algorithms
-Implement algorithms suitable for anomaly detection:
 - **Isolation Forest**: Efficient for high-dimensional datasets.
-- **One-Class SVM**: Effective for novelty detection.
-- **Autoencoders**: Neural network-based approach that identifies anomalies by reconstruction errors.
+- **Random Forest**: 
 
 ## Model Training
 Split the dataset into training and testing sets. Train the anomaly detection model using the training set.
