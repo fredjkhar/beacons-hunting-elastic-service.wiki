@@ -53,4 +53,17 @@ The goal is to develop a robust system for detecting malware activities, specifi
 2. **Data Analysis**: Utilization of Kibana for real-time data visualization, enabling security analysts to monitor system behavior and conduct incident investigations.
 3. **YARA Integration**: Application of selected YARA rules to log data to identify known malware signatures and tactics, either pre- or post-indexing in Elasticsearch.
 4. **ML Model**: Training of an ML model on historical log data aimed at detecting patterns and anomalies indicative of malware, with continuous analysis of incoming data for potential threats.
-5. **Alerting and Response**: Configuration of Kibana alerts to notify security teams about potential malware detections from YARA rules or ML models, facilitating prompt investigative and responsive actions.
+5. **Alerting and Response**: (Initial/Test configuration) Configuration of Kibana alerts to notify security teams about potential malware detections from YARA rules or ML models, facilitating prompt investigative and responsive actions.
+
+### ML Datasets
+1. **[Empire Userland Registry Run Keys](https://securitydatasets.com/notebooks/atomic/windows/persistence/SDWIN-190319023812.html#)**: This dataset represents adversaries modifying local Run registry keys (i.e. HKLM:SOFTWARE\Microsoft\Windows\CurrentVersion\Run) for persistence. It also captures the execution of the persistence mechanism.
+2. **[Empire Userland Scheduled Tasks](https://securitydatasets.com/notebooks/atomic/windows/persistence/SDWIN-190319024742.html#)**: This dataset represents adversaries creating and/or executing local scheduled tasks to maintain persistence in an environment.
+3. **[Remote Scheduled Task Creation](https://securitydatasets.com/notebooks/atomic/windows/persistence/SDWIN-201219070027.html)**: This dataset represents a threat actor creating a scheduled task remotely using schtasks.
+4. **[Remote Scheduled Task Modification](https://securitydatasets.com/notebooks/atomic/windows/persistence/SDWIN-201219075059.html#)**: This dataset represents a threat actor modifying a scheduled task remotely.
+
+### Other datasets
+
+https://securitydatasets.com/notebooks/atomic/windows/persistence/intro.html
+
+![image](https://github.com/fredjkhar/SEG491X-T64-Capstone/assets/105554676/e674e4f5-5e79-40ca-8c6e-76539236c1b0)
+
