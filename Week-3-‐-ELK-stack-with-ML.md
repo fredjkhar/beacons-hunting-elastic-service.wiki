@@ -27,3 +27,30 @@ Together, Elasticsearch, Logstash, Kibana, and Beats form the ELK Stack, which i
 - [Elastic YouTube Channel](https://www.youtube.com/watch?v=dRV4MshJCNw&ab_channel=Elastic)
 - [Winlogbeat Documentation](https://www.elastic.co/beats/winlogbeat)
 - [Windows Event Log IDs Reference (PDF)](https://sansorg.egnyte.com/dl/qytumKxH0y)
+
+# ELK Stack with Winlogbeat and YARA
+
+### Project Overview
+The goal is to develop a robust system for detecting malware activities, specifically focusing on C2 communications and persistence mechanisms. This will be achieved by:
+
+* Collecting Windows logs using Winlogbeat.
+* Storing and indexing logs in Elasticsearch.
+* Visualizing and analyzing data with Kibana.
+* Integrating YARA rules to filter and identify specific log patterns related to malware.
+* Training an ML model to detect anomalies and patterns indicative of malware activity that might not be caught by YARA rules alone.
+
+### Components
+
+- **Elasticsearch**: Serves as the central repository for indexing and searching Windows log data.
+- **Kibana**: Offers visualization and dashboard capabilities to analyze data and monitor system alerts.
+- **Winlogbeat**: Responsible for collecting and forwarding Windows logs to Elasticsearch.
+- **YARA**: Employs tailored rules to scan logs for specific malware signatures and patterns, flagging entries for further investigation.
+- **ML Model**: Detect data anomalies and patterns that may signify malware activities, complementing static rule-based detection.
+
+### Workflow
+
+1. **Data Collection**: Deployment of Winlogbeat on Windows hosts to forward collected log data to Elasticsearch for indexing.
+2. **Data Analysis**: Utilization of Kibana for real-time data visualization, enabling security analysts to monitor system behavior and conduct incident investigations.
+3. **YARA Integration**: Application of selected YARA rules to log data to identify known malware signatures and tactics, either pre- or post-indexing in Elasticsearch.
+4. **ML Model**: Training of an ML model on historical log data aimed at detecting patterns and anomalies indicative of malware, with continuous analysis of incoming data for potential threats.
+5. **Alerting and Response**: Configuration of Kibana alerts to notify security teams about potential malware detections from YARA rules or ML models, facilitating prompt investigative and responsive actions.
