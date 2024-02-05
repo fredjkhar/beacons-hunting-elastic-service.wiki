@@ -67,3 +67,25 @@ https://securitydatasets.com/notebooks/atomic/windows/persistence/intro.html
 
 ![image](https://github.com/fredjkhar/SEG491X-T64-Capstone/assets/105554676/e674e4f5-5e79-40ca-8c6e-76539236c1b0)
 
+## Anomaly Detection Algorithms
+Implement algorithms suitable for anomaly detection:
+- **Isolation Forest**: Efficient for high-dimensional datasets.
+- **One-Class SVM**: Effective for novelty detection.
+- **Autoencoders**: Neural network-based approach that identifies anomalies by reconstruction errors.
+
+## Model Training
+Split the dataset into training and testing sets. Train the anomaly detection model using the training set.
+
+## Model Evaluation
+Evaluate the model using AUC-ROC and precision-recall metrics to assess performance.
+
+## Deployment
+Deploy the trained model to process new logs, either in real-time or batch mode.
+
+## Monitoring and Updating
+Regularly monitor model performance and update the training dataset with new log types and identified anomalies to refine the model.
+
+## Output
+The model outputs a score representing the likelihood of a log entry being an anomaly. Define a threshold to classify entries as normal or malicious based on acceptable false positive and negative rates.
+
+
