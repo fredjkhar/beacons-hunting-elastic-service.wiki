@@ -34,9 +34,9 @@ https://github.com/netevert/sentinel-attack/blob/master/parser/Sysmon-OSSEM.txt
 
 #### Step 2: Calculate scores based on timestamps
 For each IP pair, calculate:
-* Connection Count Score: Evaluates the frequency of connections against the observation period. A higher connection count within a shorter period may indicate a more regular and automated communication pattern
-* Skewness (Bowley's Skewness) Score: Indicates regularity of connection intervals between a pair of communicating IP addresses (closer to 1 suggests a more consistent communication pattern, typical of beaconing).
-* Median Absolute Deviation (MAD) Score: Reflects dispersion of connection intervals. indicates that the majority of connection intervals are closely clustered around the median interval, making it less influenced by extreme values. (lower values indicate less dispersion).
+* **Connection Count Score:** Evaluates the frequency of connections against the observation period. A higher connection count within a shorter period may indicate a more regular and automated communication pattern
+* **Skewness (Bowley's Skewness) Score:** Indicates regularity of connection intervals between a pair of communicating IP addresses (closer to 1 suggests a more consistent communication pattern, typical of beaconing).
+* **Median Absolute Deviation (MAD) Score:** Reflects dispersion of connection intervals. indicates that the majority of connection intervals are closely clustered around the median interval, making it less influenced by extreme values. (lower values indicate less dispersion).
 
 #### Step 3: Calculate the Coefficient of variation (COV) for NetFlow Analysis
 * Introduce an additional layer of analysis by measuring the similarity of NetFlow bytes across communication intervals using the Coefficient of Variation (COV). 
