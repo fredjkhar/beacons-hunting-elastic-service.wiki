@@ -35,16 +35,17 @@ https://github.com/netevert/sentinel-attack/blob/master/parser/Sysmon-OSSEM.txt
 #### Step 2: Calculate scores based on timestamps
 For each IP pair, calculate:
 * Connection Count Score: Evaluates the frequency of connections against the observation period. A higher connection count within a shorter period may indicate a more regular and automated communication pattern
-* Skewness (Bowley's Skewness) Score: Indicates regularity of connection intervals between a pair of communicating IP addresses (closer to 1 suggests more regular intervals).
+* Skewness (Bowley's Skewness) Score: Indicates regularity of connection intervals between a pair of communicating IP addresses (closer to 1 suggests a more consistent communication pattern, typical of beaconing).
 * Median Absolute Deviation (MAD) Score: Reflects dispersion of connection intervals. indicates that the majority of connection intervals are closely clustered around the median interval, making it less influenced by extreme values. (lower values indicate less dispersion).
 
-#### Step 3: Calculate the Coefficient of variation (COV)
+#### Step 3: Calculate the Coefficient of variation (COV) for NetFlow Analysis
 * Introduce an additional layer of analysis by measuring the similarity of NetFlow bytes across communication intervals using the Coefficient of Variation (COV). 
 * COV can be used to examine how consistent the sizes of the messages being sent are. If malware is communicating at regular intervals and sending messages of roughly the same size, this could result in a low COV, hinting at potential beaconing activity.
 
 #### Step 4: Periodicity and Jitter Handling
+* Refine detection methods to account for regular communication patterns and their variability.
 * Autocorrelation: A statistical tool used to measure the relationship between a dataset and a lagged (time-shifted) version of itself over successive time intervals. It helps determine how well the current values of the dataset predict future values.
-* Jitter modeling: Jitter introduces variability into the beaconing intervals, which can make periodicity harder to detect with straightforward autocorrelation.
+* Jitter modeling: Jitter introduces variability into the beaconing intervals, which can make periodicity harder to detect with straightforward autocorrelation. Jitter Modeling adjusts for the intentional variability (jitter) in beacon intervals introduced by attackers to evade detection. By modeling this variability, the analysis can still identify underlying periodic patterns.
 
 #### Step 5: Data bucketing for Scalability
 Data Bucketing with MapReduce: Segment data by applying the data bucketing process to the network data, organizing it by time intervals. Utilize a MapReduce-like approach to calculate statistics for each bucket independently, then aggregate the results.
