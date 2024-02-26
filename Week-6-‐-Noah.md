@@ -1,0 +1,91 @@
+Why Use Docker
+What is Docker
+Docker is an open platform for developing, shipping, and running applications. Docker enables you to separate your applications from your infrastructure so you can deliver software quickly. With Docker, you can manage your infrastructure in the same ways you manage your applications. By taking advantage of Docker's methodologies for shipping, testing, and deploying code, you can significantly reduce the delay between writing code and running it in production.
+
+Simply put, Docker allows you to ship, test, and deploy your applications in any environment without worrying about incompatible issues regardless of the machine’s configuration settings. Thus, no less work when developing applications coupled with a standardized way to deploy them.
+
+Docker streamlines the development lifecycle by allowing developers to work in standardized environments using local containers which provide your applications and services. Containers are great for continuous integration and continuous delivery (CI/CD) workflows.
+
+Consider the following example scenario:
+Your developers write code locally and share their work with their colleagues using Docker containers.
+They use Docker to push their applications into a test environment and run automated and manual tests.
+When developers find bugs, they can fix them in the development environment and redeploy them to the test environment for testing and validation.
+When testing is complete, getting the fix to the customer is as simple as pushing the updated image to the production environment.
+
+https://docs.docker.com/get-started/overview/
+[What Is Docker and Why Should You Use It [Containers 101] - Sematext](https://sematext.com/glossary/docker/#:~:text=Docker%20is%20popular%20because%20it,was%20used%20to%20write%20Docker%3F)
+
+Docker vs Bare Metal
+Containers virtualize just the operating system, instead of virtualizing the entire physical machine like VMs.
+Difference between running on bare metal and in a container is less than 1% (0.8%). Containers share the hosts resources better than a virtual machine is able to.
+[Elasticsearch on Docker Tutorial | Elastic Docker Containers Configuration - Sematext](https://www.youtube.com/watch?v=TpiHgWqW4Yw&ab_channel=Sematext)
+https://medium.com/techmormo/what-is-virtualization-bare-metal-vs-virtual-machines-vs-containers-f3d8be22ad34
+Docker Advantages
+Here are some of the main benefits that you’d get from implementing Docker:
+
+Cost-saving: Docker containers use far less memory, especially when compared to their counterparts (virtual machines). Thus, you spend less on IT infrastructure resources.
+Flexible resource sharing: Your containerized apps are all running on the same operating system even though your application and its dependencies are isolated from the underlying operating system and other containers by Docker containers.
+Multi-Cloud Platforms: Almost all of the main cloud service providers support running Docker, and switching between environments is simple. Thus, you can ship anytime and anywhere.
+Configuration and consistent delivery of your applications: Docker offers a faster, more resource-efficient, and standardized way to develop, ship, and run applications. Applications can be distributed on various platforms without worrying about framework, library, and compatibility issues.
+Pipelines: Docker allows you to standardize the development and release cycle. This acts as a form of legacy change management for applications and encourages Continuous Integration and Continuous Delivery (CI/CD). Thus, building agile and scalable applications is possible.
+Containers can run anywhere agnostically
+Consistent environment and scalable
+Easy to manage
+Container orchestration to automate the maintenance process.
+
+
+Setting Up ELK With Docker
+Download
+Download docker if not already installed
+
+Download and unzip the following
+https://github.com/deviantony/docker-elk
+Installation
+Open a command prompt and cd to the downloaded folder
+Run docker-compose up
+Configuration
+Configuration setting are found in the docker-compose.yml and .env files
+Kibana Features
+https://www.elastic.co/guide/en/fleet/8.12/fleet-overview.html
+Fleets
+https://www.elastic.co/guide/en/kibana/current/fleet.html
+
+Agents
+Elastic Agent is a single, unified way to add monitoring for logs, metrics, and other types of data to a host. It can also protect hosts from security threats, query data from operating systems, forward data from remote services or hardware, and more. A single agent makes it easier and faster to deploy monitoring across your infrastructure. Each agent has a single policy you can update to add integrations for new data sources, security protections, and more.
+
+As the following diagram illustrates, Elastic Agent can monitor the host where it’s deployed, and it can collect and forward data from remote services and hardware where direct deployment is not possible.
+https://www.elastic.co/guide/en/fleet/current/fleet-overview.html
+https://www.elastic.co/elastic-agent
+Alerts
+Alerting enables you to define rules, which detect complex conditions within different Kibana apps and trigger actions when those conditions are met. Alerting is integrated with Observability, Security, Maps and Machine Learning. It can be centrally managed from Stack Management and provides a set of built-in connectors and rules for you to use.
+
+Alerting works by running checks on a schedule to detect conditions defined by a rule. When a condition is met, the rule tracks it as an alert and responds by triggering one or more actions. Actions typically involve interaction with Kibana services or third party integrations. Connectors enable actions to talk to these services and integrations. This section describes all of these elements and how they operate together.
+https://www.elastic.co/guide/en/kibana/current/kibana-alerts.html
+https://www.elastic.co/guide/en/kibana/current/alerting-getting-started.html
+Integrations
+Elastic integrations provide an easy way to connect Elastic to external services and systems, and quickly get insights or take action. They can collect new sources of data, and they often ship with out-of-the-box assets like dashboards, visualizations, and pipelines to extract structured fields out of logs and events. This makes it easier to get insights within seconds. Integrations are available for popular services and platforms like Nginx or AWS, as well as many generic input types like log files.
+
+Kibana provides a web-based UI to add and manage integrations. You can browse a unified view of available integrations that shows both Elastic Agent and Beats integrations.
+
+https://www.elastic.co/guide/en/integrations-developer/current/what-is-an-integration.html
+https://www.elastic.co/integrations
+
+Windows Integration
+What Does Windows Integration Do?
+Collect logs and metrics from Windows OS and services with Elastic Agent.
+The Windows integration allows you to monitor the Windows OS, services, applications, and more.
+
+Use the Windows integration to collect metrics and logs from your machine. Then visualize that data in Kibana, create alerts to notify you if something goes wrong, and reference data when troubleshooting an issue.
+
+For example, if you wanted to know if a Windows service unexpectedly stops running, you could install the Windows integration to send service metrics to Elastic. Then, you could view real-time changes to service status in Kibana's [Metrics Windows] Services dashboard.
+
+https://docs.elastic.co/en/integrations/windows
+How To Use It With Sysmon
+Logs help you keep a record of events that happen on your machine. Log data streams collected by the Windows integration include forwarded events, PowerShell events, and Sysmon events. Log collection for the Security, Application, and System event logs is handled by the System integration. See more details in the Logs reference.
+
+Elastic Security-Labs
+https://www.elastic.co/security-labs
+
+https://www.elastic.co/security-labs/hunting-for-lateral-movement-using-event-query-language
+https://www.elastic.co/security-labs/identifying-beaconing-malware-using-elastic
+https://www.elastic.co/security-labs/detect-credential-access
