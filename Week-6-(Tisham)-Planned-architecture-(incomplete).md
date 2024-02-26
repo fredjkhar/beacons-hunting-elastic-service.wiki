@@ -12,7 +12,7 @@ Jupyter: Using Jupyter Notebooks we can create queries in Python on the data sto
 
 Kibana + ElastAlert: Alternatively, we can use Kibana alongside ElastAlert.
 
-### Explain how a single machine that hosts the ELK stack will ingest the data, store the data, and how it can be indexed and queried with python
+### How data will be processed/collected on a single machine
 
 Each machine with Sysmon running on it would log the data, pipe it through Logstash into the ElasticSearch database such that we would be able to run queries and visualise/analyse the data.
 
