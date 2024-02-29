@@ -1,6 +1,6 @@
 # Week 6 - ELK Stack and beyond
 
-## 3. Beacon Score Calculation
+## Beacon Score Calculation
 
 ### a. Overview
 Detect potential Command and Control (C2) communications within network traffic by analyzing patterns of time between network connections. 
