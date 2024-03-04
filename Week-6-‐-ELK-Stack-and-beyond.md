@@ -1,5 +1,20 @@
 # Week 6 - ELK Stack and beyond
 
+## Documentation of planned architecture:
+
+Sysmon with WinlogBeats: Collects logs on system actvity - this can be used to log data on internet traffic so that we can analyze what traffic goes where and why. Sysmon is also capable of monitoring other related processes so if anything suspicious is going on at the same time as some suspect internet traffic, we have a bit more reason to inspect where that internet traffic is going and to block it/otherwise handle it. WinlogBeats is a tool that allows us to send this collected log data to Logstash (or ElasticSearch directly, if we so choose).
+
+Logstash: This will be used to pipe data from Sysmon/WinlogBeats to ElasticSearch. Logstash also allows for a variety of data transformations, allowing us to take the raw log data and transform it into easily-parsed data entries, before sending it to ElasticSearch for storage and later analysis.  
+
+ElasticSearch: A NoSQL real-time database that is very flexible and capable of storing many different kinds of data and allowing for dynamic queries. 
+
+Kibana + ElastAlert: Using Kibana alongside ElastAlert. Kibana offers many of the same tools that Jupyter Notebooks does - graphs, histograms, and other useful data visualizations. It also offers built-in integration to ElasticSearch, interactivity with the visualized data, and pre-built filters/aggregation. ElastAlert is a framework for generating alerts from any sort of anomaly from collected data in ElasticSearch. Of course, that means it’s well-suited to alerting us to the use of malware beacons from the collected log data. 
+
+Jupyter Notebooks (will probably not use): Alternatively, we can use Jupyter Notebooks in place of Kibana and/or ElastAlert. Using Jupyter we can create queries in Python on the data stored in ElasticSearch to analyze and also visualise the data. This will be immensely helpful since we could easily see and identify patterns within internet traffic to specific addresses - e.g. if there is some traffic to a specific address that we don’t understand what it’s used for that occurs more or less every hour, that could be a malware beacon that needs to be handled.
+
+![image](https://github.com/fredjkhar/SEG491X-T64-Capstone/assets/45071113/1d4fb057-5596-40a8-9007-06b2eb7df2a4)
+
+
 ## Beacon Score Calculation
 
 ### a. Overview
