@@ -1,6 +1,4 @@
-# Meeting Notes
-
-## 2024-03-11
+# 2024-03-11
 ### Logs leading up to beaconning
 Comment from client
 - Look at earlier logs would be helpful to possibly identify the ransomware earlier
