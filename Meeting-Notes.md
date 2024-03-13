@@ -7,12 +7,12 @@ Comment from client
 - Look into download cradle
 - Try to send logs from unique endpoint to elastic
 
-## Elastalert
+### Elastalert
 Comment from client
 - Start small
 - Look into detecting one event you know
 - Then two events within a specific time frame
 
-## Beaconning
+### Beaconning
 Comment from client
 - Keep looking for different datasets
