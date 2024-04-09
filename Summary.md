@@ -1,0 +1,34 @@
+## How each member contributed
+| Member Name | Work Contributed |
+| --- | --- |
+| Noah Thompson | Research + ELK + Winlogbeat Configuration |
+| Fredj  |  |
+| Tisham |  |
+| Adnane |  |
+| Sergio |  |
+
+## Summary of issues you have had to consider and resolve
+- Event Noise -> resolved using Sysmon events and only capturing event needed for our solution
+- Get everyone up and running with the ELK stack -> use a docker container to simplify the process
+- Ingest data relevant data to ELK -> Winlogbeat allows us to sent the relevant sysmon events from virtual Windows machine
+
+## Estimated time spent by each team member. Create a table and put individual contributions and time spent.
+| Name | Total Time | Contributions |
+| --- | --- | --- | 
+| Noah Thompson | 68 | Research = 30 hrs, ELK container = 20 hrs, Kibana setup = 5 hrs, Winlogbeat = 10 hrs, JupyterNotebook algorithm = 3 hrs |
+| Fredj  |  |  |
+| Tisham |  |  |
+| Adnane |  |  |
+| Sergio |  |  |
+
+## A list of all documents produced in the Wiki (with links).
+
+
+## Have you achieved what you planned for the first semester?
+We where able to achieve a solid foundation for ingest relevant Sysmon logs into ELK from multiple sources.
+We are able to use that information to run our detection in JupyterNotebook
+
+## What is your plan for the second semester (one paragraph)
+- Continue working on beaconing detection
+- Create easy to use visual representation for our data
+- Continue research on detection using other steps of ransomeware and include extra detection layers if possible
