@@ -4,7 +4,7 @@
 | Noah Thompson | Research + ELK + Winlogbeat Configuration |
 | Fredj  |  |
 | Tisham | Research + ElastAlert + Havoc C2 |
-| Adnane |  |
+| Adnane |  | Research + Elasticsearch + VirtualBox + Havoc C2 |
 | Sergio | Research + ELK + Sysmon Configuration |
 
 Note: work on ElastAlert was temporarily shelved due to it being less relevant compared to other parts of the project, also we decided to use the Metasploit framework instead of Havoc C2 due to some issues we weren't able to resolve with the Havoc C2 configuration.
@@ -20,7 +20,7 @@ Note: work on ElastAlert was temporarily shelved due to it being less relevant c
 | Noah Thompson | 68 | Research = 30 hrs, ELK container = 20 hrs, Kibana setup = 5 hrs, Winlogbeat = 10 hrs, JupyterNotebook algorithm = 3 hrs |
 | Fredj  |  |  |
 | Tisham | 45 | Research = 20 hrs, ElastAlert = 15 hrs, Havoc C2 = 10 hrs|
-| Adnane |  |  |
+| Adnane | 58 | Research = 36 hrs, ELK setup = 13 hrs, Ubuntu & VirtualBox = 2 hrs, Havoc C2 = 7 hrs |
 | Sergio | 63 | Research = 25 hrs, ELK Beaconing Lab Setup = 15 hrs, Kibana Setup = 3 hrs, Sysmon Configuration XML = 20 hrs|
 
 ## A list of all documents produced in the Wiki (with links).
