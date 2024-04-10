@@ -2,7 +2,7 @@
 | Member Name | Work Contributed |
 | --- | --- |
 | Noah Thompson | Research + ELK + Winlogbeat Configuration |
-| Fredj  |  |
+| Fredj  | Research + Beaconing algorithms + Sysmon + Metasploitable C2 |
 | Tisham | Research + ElastAlert + Havoc C2 |
 | Adnane | Research + ELK + VirtualBox + Havoc C2 |
 | Sergio | Research + ELK + Sysmon Configuration |
@@ -18,7 +18,7 @@ Note: work on ElastAlert was temporarily shelved due to it being less relevant c
 | Name | Total Time | Contributions |
 | --- | --- | --- | 
 | Noah Thompson | 70 | Research = 30 hrs, ELK container = 20 hrs, Kibana setup = 5 hrs, Winlogbeat = 10 hrs, JupyterNotebook algorithm = 5 hrs |
-| Fredj  |  |  |
+| Fredj  | 85 | Research = 35 hrs, Beaconing algorithms = 25, Sysmon config = 5h, Metasploitable C2 = 10 hrs |
 | Tisham | 65 | Research = 30 hrs, ElastAlert = 25 hrs, Havoc C2 = 10 hrs|
 | Adnane | 58 | Research = 36 hrs, ELK setup = 13 hrs, Ubuntu & VirtualBox = 2 hrs, Havoc C2 = 7 hrs |
 | Sergio | 63 | Research = 25 hrs, ELK Beaconing Lab Setup = 15 hrs, Kibana Setup = 3 hrs, Sysmon Configuration XML = 20 hrs|
