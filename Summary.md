@@ -24,7 +24,13 @@ Note: work on ElastAlert was temporarily shelved due to it being less relevant c
 | Sergio | 63 | Research = 25 hrs, ELK Beaconing Lab Setup = 15 hrs, Kibana Setup = 3 hrs, Sysmon Configuration XML = 20 hrs|
 
 ## A list of all documents produced in the Wiki (with links).
-
+[Home](https://github.com/fredjkhar/SEG491X-T64-Capstone/wiki)
+[Meeting Notes](https://github.com/fredjkhar/SEG491X-T64-Capstone/wiki/Meeting-Notes)
+[Summary](https://github.com/fredjkhar/SEG491X-T64-Capstone/wiki/Summary)
+[Week 1 - Initial Solutions Proposal](https://github.com/fredjkhar/SEG491X-T64-Capstone/wiki/Week-1-%E2%80%90-Initial-Solutions-Proposal)
+[Week 3 - ELK Stack with ML](https://github.com/fredjkhar/SEG491X-T64-Capstone/wiki/Week-3-%E2%80%90-ELK-stack-with-ML)
+[Week 6 - ELK Stack and beyond](https://github.com/fredjkhar/SEG491X-T64-Capstone/wiki/Week-6-%E2%80%90-ELK-Stack-and-beyond)
+[Week 8 - Progress update](https://github.com/fredjkhar/SEG491X-T64-Capstone/wiki/Week-8-%E2%80%90-Progress-update)
 
 ## Have you achieved what you planned for the first semester?
 We were able to achieve a solid foundation for ingesting relevant Sysmon logs into ELK from multiple sources.
