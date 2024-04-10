@@ -17,7 +17,7 @@ Note: work on ElastAlert was temporarily shelved due to it being less relevant c
 ## Estimated time spent by each team member. Create a table and put individual contributions and time spent.
 | Name | Total Time | Contributions |
 | --- | --- | --- | 
-| Noah Thompson | 68 | Research = 30 hrs, ELK container = 20 hrs, Kibana setup = 5 hrs, Winlogbeat = 10 hrs, JupyterNotebook algorithm = 3 hrs |
+| Noah Thompson | 70 | Research = 30 hrs, ELK container = 20 hrs, Kibana setup = 5 hrs, Winlogbeat = 10 hrs, JupyterNotebook algorithm = 5 hrs |
 | Fredj  |  |  |
 | Tisham | 45 | Research = 20 hrs, ElastAlert = 15 hrs, Havoc C2 = 10 hrs|
 | Adnane | 58 | Research = 36 hrs, ELK setup = 13 hrs, Ubuntu & VirtualBox = 2 hrs, Havoc C2 = 7 hrs |
