@@ -19,7 +19,7 @@ Note: work on ElastAlert was temporarily shelved due to it being less relevant c
 | --- | --- | --- | 
 | Noah Thompson | 70 | Research = 30 hrs, ELK container = 20 hrs, Kibana setup = 5 hrs, Winlogbeat = 10 hrs, JupyterNotebook algorithm = 5 hrs |
 | Fredj  |  |  |
-| Tisham | 45 | Research = 20 hrs, ElastAlert = 15 hrs, Havoc C2 = 10 hrs|
+| Tisham | 65 | Research = 30 hrs, ElastAlert = 25 hrs, Havoc C2 = 10 hrs|
 | Adnane | 58 | Research = 36 hrs, ELK setup = 13 hrs, Ubuntu & VirtualBox = 2 hrs, Havoc C2 = 7 hrs |
 | Sergio | 63 | Research = 25 hrs, ELK Beaconing Lab Setup = 15 hrs, Kibana Setup = 3 hrs, Sysmon Configuration XML = 20 hrs|
 
