@@ -3,9 +3,10 @@
 | --- | --- |
 | Noah Thompson | Research + ELK + Winlogbeat Configuration |
 | Fredj  |  |
-| Tisham |  |
+| Tisham | Research + ElastAlert + Havoc C2 |
 | Adnane |  |
 | Sergio | Research + ELK + Sysmon Configuration |
+Note: work on ElastAlert was temporarily shelved due to it being less relevant compared to other parts of the project, also we decided to use the Metasploit framework instead of Havoc C2 due to some issues we weren't able to resolve with the Havoc C2 configuration.
 
 ## Summary of issues you have had to consider and resolve
 - Event Noise -> resolved using Sysmon events and only capturing event needed for our solution
@@ -17,7 +18,7 @@
 | --- | --- | --- | 
 | Noah Thompson | 68 | Research = 30 hrs, ELK container = 20 hrs, Kibana setup = 5 hrs, Winlogbeat = 10 hrs, JupyterNotebook algorithm = 3 hrs |
 | Fredj  |  |  |
-| Tisham |  |  |
+| Tisham | 45 | Research = 20 hrs, ElastAlert = 15 hrs, Havoc C2 = 10 hrs|
 | Adnane |  |  |
 | Sergio | 63 | Research = 25 hrs, ELK Beaconing Lab Setup = 15 hrs, Kibana Setup = 3 hrs, Sysmon Configuration XML = 20 hrs|
 
@@ -25,13 +26,13 @@
 
 
 ## Have you achieved what you planned for the first semester?
-We were able to achieve a solid foundation for ingest relevant Sysmon logs into ELK from multiple sources.
+We were able to achieve a solid foundation for ingesting relevant Sysmon logs into ELK from multiple sources.
 We are able to use that information to run our detection in JupyterNotebook.
-We were able to create a proper sysmon configuration in order to filter important processes for beaconing detection and concentrate on Event ID 3 events.
-We were able to learn about Network Security find a proper solution for our project. 
+We were able to create a proper Sysmon configuration in order to filter important processes for beaconing detection and concentrated on Event ID 3 events.
+We were able to learn about Network Security to find a proper solution for our project. 
 
 
 ## What is your plan for the second semester (one paragraph)
 - Continue working on beaconing detection
 - Create easy to use visual representation for our data
-- Continue research on detection using other steps of ransomeware and include extra detection layers if possible
+- Continue research on detection using other steps of ransomware, and include extra detection layers if possible
