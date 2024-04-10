@@ -6,6 +6,7 @@
 | Tisham | Research + ElastAlert + Havoc C2 |
 | Adnane |  |
 | Sergio | Research + ELK + Sysmon Configuration |
+
 Note: work on ElastAlert was temporarily shelved due to it being less relevant compared to other parts of the project, also we decided to use the Metasploit framework instead of Havoc C2 due to some issues we weren't able to resolve with the Havoc C2 configuration.
 
 ## Summary of issues you have had to consider and resolve
