@@ -5,7 +5,7 @@
 | Fredj  |  |
 | Tisham |  |
 | Adnane |  |
-| Sergio |  |
+| Sergio | Research + ELK + Sysmon Configuration |
 
 ## Summary of issues you have had to consider and resolve
 - Event Noise -> resolved using Sysmon events and only capturing event needed for our solution
@@ -19,14 +19,17 @@
 | Fredj  |  |  |
 | Tisham |  |  |
 | Adnane |  |  |
-| Sergio |  |  |
+| Sergio | 63 | Research = 25 hrs, ELK Beaconing Lab Setup = 15 hrs, Kibana Setup = 3 hrs, Sysmon Configuration XML = 20 hrs|
 
 ## A list of all documents produced in the Wiki (with links).
 
 
 ## Have you achieved what you planned for the first semester?
-We where able to achieve a solid foundation for ingest relevant Sysmon logs into ELK from multiple sources.
-We are able to use that information to run our detection in JupyterNotebook
+We were able to achieve a solid foundation for ingest relevant Sysmon logs into ELK from multiple sources.
+We are able to use that information to run our detection in JupyterNotebook.
+We were able to create a proper sysmon configuration in order to filter important processes for beaconing detection and concentrate on Event ID 3 events.
+We were able to learn about Network Security find a proper solution for our project. 
+
 
 ## What is your plan for the second semester (one paragraph)
 - Continue working on beaconing detection
