@@ -30,7 +30,7 @@ Action Items:
 Finalize wireframes for client presentation.
 Address local setup issues.
 
-**September 24, 2024: First Client Meeting**
+**September 24, 2024**
 
 Discussion:
 
@@ -80,7 +80,7 @@ Develop test cases for backend and frontend components.
 Prepare updates for the next client meeting.
 Use of Kanban Board.
 
-**October 14, 2024: Client Meeting**
+**October 14, 2024**
 
  Built and pushed an initial vue application and currently working on displaying the information from the results csv sheet.
  Created github actions to automatically build and push containers to dockerhub on PR merge. Set up a cloud vm that runs elastic and kibana 
@@ -90,7 +90,7 @@ Use of Kanban Board.
 
 
 
-**October 22, 2024: Client Meeting**
+**October 22, 2024**
 
 Discussion:
 Plan Moving Forward: QA Team: Some team members are focusing on QA. WAG testing and unit testing for the Vue front end and detection model. Front-End Team: Developing the front end using Vue, as it is familiar to some team members. Focusing on displaying the output from the detection model in a clean, user-friendly manner. Detection Model Team: Refactoring the current code by splitting it into functions for easier testing. Implementing improvements, including a whitelist for programs.
@@ -125,7 +125,7 @@ Issues using act for local testing of GitHub workflows.
 Action Items:
 Finalize pending tasks for the next client meeting.
 
-**November 12, 2024: Client Meeting**
+**November 12, 2024**
 
 Discussion:
 Reviewed backend progress:
