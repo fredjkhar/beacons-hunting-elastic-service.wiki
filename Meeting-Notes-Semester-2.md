@@ -35,8 +35,11 @@ Address local setup issues.
 Discussion:
 
 Presented:
-Project goals and objectives.
-Initial system architecture and wireframes.
+QA Discussion Identify key areas for testing. Identify key areas for testing. Testing of ELK not common Connectivity testing could be useful Detection model should be tested Plan to test the visual representation once it is implemented. Conduct research on testing
+ELK and Deployment Need more implementation of Logstash to increase efficiency Begin planning for deployment, as multiple components require individual setups.
+Detection Model Refinements Focus on refining jitter detection Implement whitelisting for selected programs
+
+Get a demo going
 Client Feedback:
 Include data visualization for beacon analysis.
 Focus on modularity in backend services.
@@ -61,6 +64,9 @@ Debugging API communication with the frontend.
 Action Items:
 Draft backend test cases.
 Finalize API endpoints and improve connectivity with Vue.js.
+Present the next steps to Mike: https://docs.google.com/document/d/1z7p-4poWZyNDiDqnQQkhQlXbU1hT8aj9QzNKQAKCIY0/edit. 
+Sharing Ideas and how long it would take us to do it (ex. Research a particular topic, QA, detection medel improvement, UI, etc.). 
+
 
 **October 7, 2024: QA Planning (Internal Meeting)**
 
