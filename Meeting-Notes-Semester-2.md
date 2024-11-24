@@ -98,8 +98,6 @@ Discussion:
 Focused on updating the client on progress.
 Backend cloud hosting discussed but delayed due to technical issues.
 Dockerization for both frontend and backend in progress.
-Challenges:
-Coordination issues as not all team members were present.
 Action Items:
 Finalize Docker workflows for deployment.
 
@@ -122,7 +120,7 @@ Finalize pending tasks for the next client meeting.
 
 Discussion:
 Reviewed backend progress:
-Resolved VPN and Google Cloud setup issues with Mike’s guidance.
+Resolved VPN and Google Cloud setup issues with client’s guidance.
 Logs now accessible through the backend API.
 Discussed ElasticSearch integration.
 Challenges:
