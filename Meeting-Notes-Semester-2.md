@@ -1,0 +1,155 @@
+# Meeting Notes
+**September 2024**
+
+
+**September 10, 2024: Kickoff Meeting**
+
+Discussion:
+
+Assigned roles for team members (frontend, backend, documentation, testing).
+Decided on tools and frameworks, including Vue.js, Django, Docker, and ElasticSearch.
+Planned weekly internal meetings for Tuesdays, with client meetings starting later.
+
+Decisions:
+Research on project tools to be completed by the next meeting.
+
+Action Items:
+Set up the repository.
+Begin configuring local development environments.
+
+
+**September 22, 2024: Preparation for First Client Meeting**
+
+Discussion:
+Progress on repository setup.
+Drafted system architecture and initial wireframes.
+Discussed potential CI/CD workflows using GitHub Actions.
+Challenges:
+Some members faced challenges setting up development environments.
+Action Items:
+Finalize wireframes for client presentation.
+Address local setup issues.
+
+**September 24, 2024: First Client Meeting**
+
+Discussion:
+
+Presented:
+Project goals and objectives.
+Initial system architecture and wireframes.
+Client Feedback:
+Include data visualization for beacon analysis.
+Focus on modularity in backend services.
+Ensure scalability in the design.
+Decisions:
+Weekly client meetings scheduled for Tuesdays.
+Adjust project roadmap based on client feedback.
+Action Items:
+Begin researching D3.js for data visualization.
+Refine backend architecture to improve modularity.
+
+**October 2024**
+
+**October 1, 2024: Backend API Setup**
+
+Discussion:
+Worked on backend API structure and routes using Django.
+Discussed integration with ElasticSearch for log management.
+Planned QA tasks and initial testing strategies.
+Challenges:
+Debugging API communication with the frontend.
+Action Items:
+Draft backend test cases.
+Finalize API endpoints and improve connectivity with Vue.js.
+
+**October 7, 2024: QA Planning (Internal Meeting)**
+
+Discussion:
+Finalized plans for quality assurance and testing.
+Explored automation tools for frontend and backend testing.
+Challenges:
+Debugging early frontend-backend integration issues.
+Action Items:
+Develop test cases for backend and frontend components.
+Prepare updates for the next client meeting.
+
+**October 22, 2024: Client Meeting**
+
+Discussion:
+Presented progress on backend and frontend integration.
+Demonstrated modular backend design with Django.
+Shared initial findings on data visualization using D3.js.
+Client Feedback:
+Improve UI responsiveness.
+Add a feature for whitelisting programs in logs.
+Action Items:
+Begin Dockerizing the backend for cloud deployment.
+Research UI improvements for the frontend.
+
+**October 29, 2024: Progress Update**
+
+Discussion:
+Focused on updating the client on progress.
+Backend cloud hosting discussed but delayed due to technical issues.
+Dockerization for both frontend and backend in progress.
+Challenges:
+Coordination issues as not all team members were present.
+Action Items:
+Finalize Docker workflows for deployment.
+
+**November 2024**
+
+**November 5, 2024: Team Check-In**
+
+Discussion:
+Internal team meeting; no client meeting this week.
+Discussed task assignments:
+Documentation and backend testing picked up by members.
+Frontend automation testing and SonarQube setup still in progress.
+GitHub Actions workflows reviewed for frontend testing.
+Challenges:
+Issues using act for local testing of GitHub workflows.
+Action Items:
+Finalize pending tasks for the next client meeting.
+
+**November 12, 2024: Client Meeting**
+
+Discussion:
+Reviewed backend progress:
+Resolved VPN and Google Cloud setup issues with Mike’s guidance.
+Logs now accessible through the backend API.
+Discussed ElasticSearch integration.
+Challenges:
+Docker container communication issues persisted.
+Action Items:
+Refine ElasticSearch integration.
+Address API path mismatches for container-to-container communication.
+
+**November 19, 2024: Progress Update**
+
+Discussion:
+Reviewed frontend-backend integration progress.
+Focused on preparing a functional demo for the December 6 presentation.
+Finalized Docker workflows and container routing configurations.
+Challenges:
+Debugging port communication in Docker Compose.
+Action Items:
+Complete whitelisting functionality for the frontend.
+Test the entire system for the next client meeting.
+
+**November 26, 2024: Final Demo Preparation**
+
+Planned Discussion:
+Test full system functionality, including:
+Frontend-backend communication.
+ElasticSearch logs and reporting.
+Visualization using D3.js.
+Address any remaining bugs or inconsistencies.
+Ensure readiness for the December 6 presentation.
+Structure and Notes
+
+**Each meeting focused on:**
+Progress Review: Reviewing tasks completed and challenges encountered.
+Feedback Incorporation: Addressing client requests and suggestions.
+Action Plan: Assigning tasks for the upcoming week.
+Internal team check-ins were used to align goals and ensure consistent progress.
