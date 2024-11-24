@@ -71,13 +71,14 @@ Sharing Ideas and how long it would take us to do it (ex. Research a particular 
 **October 7, 2024: QA Planning (Internal Meeting)**
 
 Discussion:
-Finalized plans for quality assurance and testing.
+Finalized plans for testing.
 Explored automation tools for frontend and backend testing.
 Challenges:
 Debugging early frontend-backend integration issues.
 Action Items:
 Develop test cases for backend and frontend components.
 Prepare updates for the next client meeting.
+Use of Kanban Board.
 
 **October 22, 2024: Client Meeting**
 
