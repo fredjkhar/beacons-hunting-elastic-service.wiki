@@ -80,6 +80,16 @@ Develop test cases for backend and frontend components.
 Prepare updates for the next client meeting.
 Use of Kanban Board.
 
+**October 14, 2024: Client Meeting**
+
+ Built and pushed an initial vue application and currently working on displaying the information from the results csv sheet.
+ Created github actions to automatically build and push containers to dockerhub on PR merge. Set up a cloud vm that runs elastic and kibana 
+ containers. It’s pulling images from docker hub but we still need to manually update the vm in case there is a change to dockerfiles.
+
+ 
+
+
+
 **October 22, 2024: Client Meeting**
 
 Discussion:
