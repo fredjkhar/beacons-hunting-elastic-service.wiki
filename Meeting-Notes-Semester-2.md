@@ -64,7 +64,7 @@ Debugging API communication with the frontend.
 Action Items:
 Draft backend test cases.
 Finalize API endpoints and improve connectivity with Vue.js.
-Present the next steps to Mike: https://docs.google.com/document/d/1z7p-4poWZyNDiDqnQQkhQlXbU1hT8aj9QzNKQAKCIY0/edit. 
+Present the next steps to client : https://docs.google.com/document/d/1z7p-4poWZyNDiDqnQQkhQlXbU1hT8aj9QzNKQAKCIY0/edit. 
 Sharing Ideas and how long it would take us to do it (ex. Research a particular topic, QA, detection medel improvement, UI, etc.). 
 
 
