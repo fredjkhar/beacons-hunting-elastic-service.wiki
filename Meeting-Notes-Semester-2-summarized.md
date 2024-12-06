@@ -166,3 +166,19 @@ Progress Review: Reviewing tasks completed and challenges encountered.
 Feedback Incorporation: Addressing client requests and suggestions.
 Action Plan: Assigning tasks for the upcoming week.
 Internal team check-ins were used to align goals and ensure consistent progress.
+
+
+
+Improvements : 
+
+* Huge improvements in the backend, detecting threats, beacons 
+* Created github action to automatically run frontend test before pushing and/or merging
+* Created dockerfile and docker-compose.yml file to dockerize frontend and push to dockerhub
+* Added navigation bar to frontend
+* Added test to front end
+* Added whitelist page to frontend, created localstorage variable to hold whitelisted data
+* Filtered pulled data from api call using whitelisted data
+* Currently working on calling the api with a specific date/time range and whitelisted info to only pull desired information from elastic
+* implementation of Sonarqube and generate a Token in SonarQube
+
+
