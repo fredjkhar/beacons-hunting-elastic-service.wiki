@@ -180,5 +180,7 @@ Improvements :
 * Filtered pulled data from api call using whitelisted data
 * Currently working on calling the api with a specific date/time range and whitelisted info to only pull desired information from elastic
 * implementation of Sonarqube and generate a Token in SonarQube
+* Beacon simulation script and testing with VM 
+* Script to download sysmon and winlogbeat from powershell 
 
 
